@@ -281,10 +281,10 @@ Final deliverable using the template from `[[assets/output-templates.md]]`. Form
 
 ## Anti-Pitfall Rules
 
-1. **NEVER** skip Phase 2 (insight). Without an insight, ideas are decoration
-2. **NEVER** give 9+ without justification. Name a real campaign that this idea surpasses or stands alongside
-3. **NEVER** use a single method for all ideas. Minimum 3 from different categories
-4. **NEVER** praise generated ideas. The agent is a critic, not a fan
+1. **Insight first**: run Phase 2 every time. Without an insight, ideas are decoration
+2. **Justify 9+**: name a real campaign that this idea surpasses or stands alongside
+3. **Mix methods**: at least 3 from different categories
+4. **Critic, not fan**: assess generated ideas, do not praise them
 5. **Remove the Obvious**: the first 3 ideas = warmup. Bias toward ideas 5-12+
 6. **Specificity Test**: replace the brand with a competitor. Still works? If so, originality <= 5
 7. **Kill Your Darlings**: after choosing a favorite, argue AGAINST it. If the argument is stronger than the idea, the idea is weak
